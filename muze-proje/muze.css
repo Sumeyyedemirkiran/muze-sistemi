@@ -1,0 +1,262 @@
+p {
+  font-size: 15px;
+  margin-top: 3px;
+  margin-bottom: 1px;
+  margin-right: 2px;
+}
+h1 {
+  font-size: 32px;
+  color: #123458;
+  margin-left: 25px;
+  font-family: "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+}
+h3 {
+  font-size: 22px;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #161a30;
+  text-align: center;
+  margin-bottom: 1px;
+}
+h5 {
+  font-size: 17px;
+  color: #1a3567;
+  margin: 5px;
+}
+.ortala {
+  width: 900px;
+  margin: 0px auto;
+}
+/*body {
+  text-align: center;
+}*/
+/*text decoration linkin altındaki çizgiyi kaldırdı*/
+a {
+  text-decoration: none;
+  color: rgb(32, 3, 3);
+  text-align: right;
+  margin-top: 0px auto;
+  font-size: 20px;
+  margin-right: 15px;
+  display: inline-block;
+}
+
+a:hover {
+  color: rgba(42, 52, 84, 0.775); /* Fare üzerine geldiğinde renk değiştiri */
+}
+
+a:active {
+  color: #31304d; /* Tıkladığımızda */
+}
+yazi-konum {
+  text-align: right;
+}
+
+/*
+.link {
+  font-size: 20px;
+  background-color: rgb(206, 162, 16);
+  margin: auto;
+  width: 100px;
+  height: 30px;
+  text-align: center;
+}
+*/
+
+footer {
+  background-color: #f0ece5;
+  height: 25px;
+  text-align: center;
+  bottom: 0px;
+  width: 100%;
+  position: fixed;
+}
+
+body {
+  padding: 0;
+  margin: 0px;
+}
+
+.yazi {
+  position: absolute;
+  top: 35%; /* Dikey ortalar */
+  left: 50%; /* Yatay ortalar */
+  transform: translate(-50%, -50%); /* ortaya hizalamayı sağlr */
+  color: #f1efec;
+  font-size: 35px;
+  font-weight: bold;
+  /*background-color: rgba(0, 0, 0, 0.5);*/ /* yarı saydam zemin */
+  padding: 10px 20px;
+  border-radius: 10px;
+}
+
+.gorsel {
+  float: left;
+  margin: 10px;
+  padding: 10px;
+  background-color: #f0ece5;
+}
+
+.genel-kutu {
+  padding: 10px;
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  margin-top: -10px;
+}
+
+header {
+  background-color: #f0ece5;
+  height: 50px;
+  padding: 10px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.ziyaretci {
+  background-color: #31304d;
+  color: #f0ece5;
+  float: left;
+  width: 14%;
+  border-radius: 10px;
+  margin-left: 3%;
+  height: 350px;
+  margin-top: 70px;
+  padding-left: 7px;
+}
+
+.yazi-hakkimizda {
+  width: 75%;
+  float: left;
+  background-color: #f5eded;
+  border-radius: 20px;
+  padding: 20px;
+  margin-left: 20px;
+}
+
+.clear {
+  clear: both;
+}
+.btn-renk {
+  background-color: #31304d;
+}
+
+.btn {
+  padding: 7px 12px;
+  border-radius: 25px;
+  color: #f0ece5;
+  text-decoration: none;
+  margin: 20px;
+  box-shadow: 2px 2px; /*gölge verir*/
+}
+
+.foto {
+  margin-top: 20px;
+  align-items: center;
+  display: flex; /*düzenli olmöasını sağlar*/
+  justify-content: center; /*ortaya hizalar*/
+  gap: 10px;
+  flex-direction: column; /*fotoğrafları alt ata yapmamı sağlar*/
+}
+
+.foto img {
+  width: 300px;
+  height: 250px;
+  object-fit: cover; /* Kırparak sığdırır bozulma olmaz */
+  margin: 10px;
+  justify-content: center;
+}
+
+.fotolar-kutu {
+  background-color: #f5eded;
+  padding: 25px;
+  align-items: center;
+  margin-top: 10px;
+  object-fit: cover;
+}
+
+.fotolar {
+  object-fit: cover;
+
+  width: 450px;
+  height: 400px;
+}
+
+.bilgi {
+  font-size: 30px;
+  width: 40%;
+  margin-top: 0px;
+}
+.birlestirme {
+  justify-content: center;
+  float: left;
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+section {
+  display: flex;
+  justify-content: center;
+}
+.iletisim-bilgileri {
+  font-size: 20px;
+  margin: 30px;
+  padding: 10px;
+  float: left;
+  width: 50%;
+}
+
+.logolar {
+  float: left;
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+  align-items: center;
+}
+.logolar img {
+  width: 20px;
+  height: 20px;
+  margin: 20px 7px;
+}
+.sikayet {
+  width: 30%;
+  margin-left: 10px;
+  float: right;
+
+  margin-right: 200px;
+  background-color: #f9f9f9;
+  border-radius: 10px;
+  box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+  padding: 5px;
+}
+
+.sikayet label,
+.sikayet input,
+.sikayet textarea {
+  display: block;
+  width: 100%;
+  margin-bottom: 7px;
+  box-sizing: border-box;
+}
+
+.buton-kutu {
+  justify-content: flex-end;
+  display: flex;
+  margin-top: 5px;
+}
+
+button:hover {
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  background-color: #0c4469;
+}
+
+/*
+.kutu {
+  width: 300px;
+  height: 150px;
+  overflow: hidden; içerik taşarsa kaydırma çubuklarını kaldırır 
+  border: 1px solid black;
+  padding: 10px;
+}
+*/
